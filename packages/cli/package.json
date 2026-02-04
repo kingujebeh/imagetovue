@@ -1,0 +1,12 @@
+{
+  "name": "@imagetovue/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "imagetovue": "./src/cli.js"
+  },
+  "dependencies": {
+    "@imagetovue/shared": "*",
+    "commander": "^12.1.0"
+  }
+}
